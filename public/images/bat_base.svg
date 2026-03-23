@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 640" width="480" height="1280">
+  <defs>
+    <linearGradient id="b" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9a7b4f"/>
+      <stop offset="40%" stop-color="#d4bc91"/>
+      <stop offset="100%" stop-color="#7d5a38"/>
+    </linearGradient>
+    <linearGradient id="h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1a2332"/>
+      <stop offset="100%" stop-color="#2d3b52"/>
+    </linearGradient>
+    <filter id="s" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+  <rect width="240" height="640" fill="#f4f1ea"/>
+  <g filter="url(#s)">
+    <path fill="url(#b)" stroke="#5c4a2e" stroke-width="1.5"
+      d="M78 48 L162 48 L172 320 L154 520 L142 598 L98 598 L86 520 L68 320 Z"/>
+    <path fill="url(#h)" stroke="#0f141c" stroke-width="1.2"
+      d="M98 598 L142 598 L148 628 L92 628 Z"/>
+    <path fill="none" stroke="#a67c3a" stroke-width="0.9" opacity="0.45"
+      d="M88 180 Q120 168 152 180 M88 240 Q120 228 152 240 M88 300 Q120 288 152 300"/>
+  </g>
+</svg>
